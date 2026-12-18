@@ -1,0 +1,7 @@
+cbox
+test_unit
+bench_clock
+*.o
+*.dSYM/
+rootfs/
+.vscode/
